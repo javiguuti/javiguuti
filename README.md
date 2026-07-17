@@ -21,7 +21,7 @@ This project demonstrates a complete end-to-end supervised machine learning work
 
 **Repository:**
 
-https://github.com/javiguuti/trabajo_grupal_final
+[Adult Income Classification using Machine Learning] https://github.com/javiguuti/trabajo_grupal_final
 
 ---
 
