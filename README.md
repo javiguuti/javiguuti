@@ -1,33 +1,49 @@
+# Hi, I'm Javier Gutiérrez 👋
 
-Hi, I'm Javier Gutiérrez
+Data Science & Business Analytics undergraduate at **ESIC University** (Madrid, Spain).
 
-Data Science & Business Analytics undergraduate at ESIC University (Madrid, Spain).
+I am interested in applying **machine learning** and **data analysis** to real-world problems in healthcare, agriculture and business analytics.
 
-I am interested in applying machine learning and data analysis to real-world problems in healthcare, agriculture and business analytics.
+---
 
-### Featured Project
+## Featured Project
 
 ### Adult Income Classification using Machine Learning
 
-Exploratory Data Analysis
-Data Preprocessing
-Feature Engineering
-Machine Learning
-Model Evaluation
+This project demonstrates a complete end-to-end supervised machine learning workflow, including:
 
-Repository:
-github.com/javiguuti/trabajo_grupal_final
+- Exploratory Data Analysis (EDA)
+- Data Preprocessing
+- Feature Engineering
+- Machine Learning Model Training
+- Model Comparison
+- Model Evaluation
 
-### Technical Skills
-Python
-SQL
-R
-Pandas
-NumPy
-Scikit-learn
-Git
-GitHub
+🔗 **Repository:**
 
-### Current Goal
+https://github.com/javiguuti/trabajo_grupal_final
+
+---
+
+## Technical Skills
+
+- Python
+- SQL
+- R
+- Pandas
+- NumPy
+- Scikit-learn
+- Matplotlib
+- Seaborn
+- Git
+- GitHub
+
+---
+
+## Current Goal
 
 I am currently applying for research-oriented Master's programs and Graduate Student Researcher (GSR) opportunities in the United States.
+
+I am particularly interested in contributing to interdisciplinary research projects involving machine learning, data science and real-world data analysis.
+
+Thank you for visiting my profile. Feel free to explore my featured repository to learn more about my work.
