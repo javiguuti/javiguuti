@@ -1,4 +1,4 @@
-# Hi, I'm Javier Gutiérrez 👋
+# Hi, I'm Javier Gutiérrez 
 
 Data Science & Business Analytics undergraduate at **ESIC University** (Madrid, Spain).
 
