@@ -19,7 +19,7 @@ This project demonstrates a complete end-to-end supervised machine learning work
 - Model Comparison
 - Model Evaluation
 
-🔗 **Repository:**
+**Repository:**
 
 https://github.com/javiguuti/trabajo_grupal_final
 
