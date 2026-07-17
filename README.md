@@ -1,16 +1,33 @@
-## Hi there 👋
 
-<!--
-**javiguuti/javiguuti** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hi, I'm Javier Gutiérrez
 
-Here are some ideas to get you started:
+Data Science & Business Analytics undergraduate at ESIC University (Madrid, Spain).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am interested in applying machine learning and data analysis to real-world problems in healthcare, agriculture and business analytics.
+
+### Featured Project
+
+### Adult Income Classification using Machine Learning
+
+Exploratory Data Analysis
+Data Preprocessing
+Feature Engineering
+Machine Learning
+Model Evaluation
+
+Repository:
+github.com/javiguuti/trabajo_grupal_final
+
+### Technical Skills
+Python
+SQL
+R
+Pandas
+NumPy
+Scikit-learn
+Git
+GitHub
+
+### Current Goal
+
+I am currently applying for research-oriented Master's programs and Graduate Student Researcher (GSR) opportunities in the United States.
